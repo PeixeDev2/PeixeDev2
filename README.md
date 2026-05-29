@@ -26,5 +26,5 @@
 
 ## Contato
 
-- LinkedIn: coloque seu link aqui
+- LinkedIn: https://www.linkedin.com/in/daniel-peixe/
 - GitHub: https://github.com/PeixeDev2
