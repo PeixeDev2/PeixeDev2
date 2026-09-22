@@ -1,4 +1,4 @@
-# Olá, eu sou Daniel 👋
+# Olá, me chamo Daniel 👋
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas  
 💼 Auxiliar de Suporte de TI  
