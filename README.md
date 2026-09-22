@@ -1,7 +1,7 @@
 # Olá, eu sou Daniel 👋
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas  
-💼 Estagiário de Suporte de TI  
+💼 Auxiliar de Suporte de TI  
 💻 Em transição e evolução na área de desenvolvimento backend  
 
 ## Atualmente estudando
