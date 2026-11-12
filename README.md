@@ -1,6 +1,6 @@
 # Olá, me chamo Daniel 👋
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas  
+🎓 Graduado em Análise e Desenvolvimento de Sistemas  
 💼 Auxiliar de Suporte de TI  
 💻 Em transição e evolução na área de desenvolvimento backend  
 
@@ -23,6 +23,7 @@
 - Sistema Web Biblioteca Unicesumar
 - API CRUD com Java e Spring Boot
 - Exercícios de lógica e estrutura de dados
+- Laboratório de Infraestrutura -PeixeTech
 
 ## Contato
 
